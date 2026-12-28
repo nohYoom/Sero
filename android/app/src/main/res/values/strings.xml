@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Sero</string>
+    <string name="title_activity_main">Sero</string>
+    <string name="package_name">dev.nohyoom.sero</string>
+    <string name="custom_url_scheme">dev.nohyoom.sero</string>
+</resources>
